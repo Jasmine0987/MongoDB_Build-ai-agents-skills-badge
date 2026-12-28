@@ -4,7 +4,7 @@ A multi-tool AI agent that leverages MongoDB to answer questions and summarize d
 
 ## Badges and Certificates
 ![AI Agent Certificate](badge.png)
-
+[![Skills Certificate](SkillsCert20261228-21-8tbmku.pdf)](SkillsCert20261228-21-8tbmku.pdf)
 
 ## ✨ Features
 
