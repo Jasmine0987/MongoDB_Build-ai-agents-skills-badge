@@ -2,6 +2,10 @@
 
 A multi-tool AI agent that leverages MongoDB to answer questions and summarize documentation, built with LangGraph and LangChain.
 
+## Badges and Certificates
+![AI Agent Certificate](badge.png)
+
+
 ## ✨ Features
 
 - **Question Answering**: Uses vector search to find relevant MongoDB documentation
