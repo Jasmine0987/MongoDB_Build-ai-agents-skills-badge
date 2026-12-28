@@ -45,10 +45,11 @@ graph TD
     classDef tool fill:#f3e5f5,stroke:#6a1b9a,stroke-width:2px;
     classDef mongodb fill:#e8f5e9,rgba(0,128,0,0.3),stroke:#2e7d32,stroke-width:2px;
     classDef decision fill:#fff3e0,rgba(255,152,0,0.3),stroke:#ef6c00,stroke-width:2px;
+```
 
-2. Data Flow
+### 2. Data Flow
 
-mermaid
+```mermaid
 graph LR
     user_query[User Query]:::user
     embedding[Generate Embedding]:::llm
@@ -67,20 +68,22 @@ graph LR
     classDef llm fill:#f3e5f5,stroke:#673ab7,stroke-width:2px;
     classDef collection fill:#e8f5e9,rgba(0,128,0,0.2),stroke:#2e7d32,stroke-width:2px;
     classDef output fill:#e0f7fa,rgba(0,183,216,0.3),stroke:#00bcd4,stroke-width:2px;
+```
 
-📁 Project Structure
+## 📁 Project Structure
 
-.
-├── main.py              # Agent implementation
-├── key_param.py         # Configuration (API keys, connection strings)
-├── README.md            # This file
-├── PROJECT_SUMMARY.md   # Comprehensive project documentation
-├── MEMORY.md            # Memory tracking file
-├── INSTRUCTIONS_FOR_USER.md  # User guidance document
-├── PROOF_OF_WORK_REPORT.md  # Proof of work documentation
-└── ARCHITECTURE_DIAGRAM.md  # Architecture diagrams (Mermaid)
 
-🛠️ Technologies
+├── 📄 main.py              # 🤖 Agent implementation - Core agent logic with LangGraph workflow, tool integration, and MongoDB checkpointer
+├── 📄 key_param.py         # ⚙️ Configuration - API keys (OpenAI, Voyage AI) and MongoDB connection URI
+├── 📄 README.md            # 📖 Documentation - Project overview, features, architecture diagrams, and usage guide
+├── 📄 PROJECT_SUMMARY.md   # 📋 Comprehensive documentation - Detailed project description, outcomes, and certification details
+├── 📄 MEMORY.md            # 🧠 Memory tracking - Tracks conversation state and MongoDB checkpointer configuration
+├── 📄 INSTRUCTIONS_FOR_USER.md  # 👤 User guide - Setup instructions, API key configuration, and running the agent
+├── 📄 PROOF_OF_WORK_REPORT.md  # 📜 Work documentation - Detailed proof of work with architecture, features, and certification info
+└── 📄 ARCHITECTURE_DIAGRAM.md  # 🎯 Architecture diagrams - Mermaid diagrams illustrating agent workflow and data flow
+---
+
+## 🛠️ Technologies
 
 - LangGraph: Agent framework with cyclical graph workflows
 - LangChain: Tool integration and LLM interaction
@@ -88,7 +91,7 @@ graph LR
 - Voyage AI: Embedding model (voyage-3-lite, 512 dimensions)
 - OpenAI: LLM (GPT-4o or compatible)
 
-🚀 Getting Started
+## 🚀 Getting Started
 
 1. Install dependencies: pip install pymongo langchain langgraph voyageai openai
 2. Configure API keys in key_param.py
@@ -96,7 +99,7 @@ graph LR
 4. Create vector search index on chunked_docs
 5. Run: python main.py
 
-📜 License
+## 📜 License
 
 MIT License - feel free to use and modify for educational purposes.
 
